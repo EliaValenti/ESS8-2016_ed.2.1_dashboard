@@ -27,10 +27,22 @@ The dashboard explores European public opinion on climate change and energy pref
 ```text
  ESS8-2016_ed.2.1_dashboard
 │
+├── Data
+   ├── Climate Data Clean.csv
+   ├── Climate Data Clean.xlsx
+   └── ESS Round 8 Data.csv
+├── Images
+   ├── dashboard_page1.png
+   ├── dashboard_page2.png
+   └── dashboard_page3.png
+├── Variables
+   ├── Group Climate change SEZ VARIABLES.xlsx
+   └── variables.csv
 ├── Dashboard.pbix
 ├── ESS Documentation.pdf
 ├── Insights.docx
 └── README.md
+
 ```
 
 ---
