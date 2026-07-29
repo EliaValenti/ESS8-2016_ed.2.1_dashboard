@@ -1,3 +1,27 @@
+## Dashboard Preview
+
+### Page 1 — Overview
+
+The overview page provides a general picture of European public opinion on climate change, including key KPIs, country comparisons and perceptions about climate change causes and impacts.
+
+![Overview](Images/dashboard_page1.png)
+
+---
+
+### Page 2 — Energy Sources
+
+This page analyzes public preferences for different energy sources across Europe, allowing comparisons between countries and regions through interactive filters.
+
+![Energy Sources](Images/dashboard_page2.png)
+
+---
+
+### Page 3 — Climate Concerns
+
+The final page focuses on the main concerns related to climate change and energy, highlighting the factors that worry European citizens the most.
+
+![Climate Concerns](Images/dashboard_page3.png)
+
 #  European Public Opinion on Climate Change and Energy Preferences
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
